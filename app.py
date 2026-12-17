@@ -9,6 +9,7 @@ Design choices made specifically to keep this clean on SonarQube / SAST scans:
 - No use of eval/exec, no string-built SQL, no shell=True subprocess calls
 - Input on the one dynamic route is validated and length-capped before use
 - Generic exception handler avoids leaking stack traces to clients
+
 """
 
 import logging
