@@ -1,6 +1,4 @@
-
 """
-comment 1
 Simple, security-conscious Flask web app.
 
 Design choices made specifically to keep this clean on SonarQube / SAST scans:
