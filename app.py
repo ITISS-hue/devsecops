@@ -1,7 +1,7 @@
 """
 Simple,  security-conscious Flask web app.
 
-Design choices made specifically to keep this clean on SonarQube / SAST scans:
+  Design choices made specifically to keep this clean on SonarQube / SAST scans:
 - No hardcoded secrets or credentials (reads from environment only)
 - Debug mode is never enabled
 - No use of eval/exec, no string-built SQL, no shell=True subprocess calls
